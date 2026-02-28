@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Adventure Gear Co - Home</title>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> 			<!-- Bootstrap -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet"> <!-- Google fonts -->
+		<link rel="stylesheet" href="style.css">
+		<!--[if lt IE 9]><script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->   <!-- Script for I.E. earlier versions -->
+	</head>
+	<body>
+		<header>
+		<!--Navbar (Bootstrap class)-->
+		<nav class="navbar navbar-expand-md navbar-dark modify-navbar">
+			<div class="container-fluid">
+			<a class="navbar-brand" href="index.html">
+				<img src="images/logo/AdventureGearLogo.jpg" alt="Adventure Gear Co. Logo" style="max-width:160px;"> <!-- Logo made in https://canva.com -->
+			</a>
+			<!--Menu button (Bootstrap class)-->
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" 
+					aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-btn"></span>
+			</button>
+			<!--Menu itens (Bootstrap class)-->
+			<div class="collapse navbar-collapse" id="navbarMain">
+				<ul class="navbar-nav mb-2 mb-md-0 ms-auto">
+					<li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+					<li class="nav-item"><a class="nav-link" href="shop.html">Shop all</a></li>
+					<li class="nav-item"><a class="nav-link" href="clothing.html">Clothing</a></li>
+					<li class="nav-item"><a class="nav-link" href="footwear.html">Footwear</a></li>
+					<li class="nav-item"><a class="nav-link" href="equipment.html">Equipment</a></li>
+					<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+				</ul>
+				<!--Search box menu (Bootstrap class)-->
+				<form class="d-flex search-box" role="search">
+				<input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+				<!--Lupe icon (Bootstrap class)-->
+				<button class="btn search-btn" type="submit">
+				<i class="bi bi-search"></i>
+				</button>
+				</form>
+			</div>
+			</div>
+		</nav>
+		</header>
+		<!--Main page-->
+		<main>	
+			<!--Hero banner-->
+		<div class="container-fluid px-4 py-5 modify-container"> 							<!-- Bootstrap classes for Banners and Carousel -->
+			<div class="row flex-lg-row-reverse align-items-center mb-4 mb-md-0"> 
+				<div class="col-md-10 col-lg-6">
+			<!--slideshow-->	
+					<div id="carouselSlides" class="carousel slide" data-bs-ride="carousel">
+						<div class="carousel-inner">					<!-- Images taken from https://freepik.com -->
+							<div class="carousel-item active">
+								<img src="images/home/mountain1.jpg" class="img-fluid d-block mx-lg-auto" alt="Image of Mountain 1">
+							</div>
+							<div class="carousel-item">
+								<img src="images/home/mountain2.jpg" class="img-fluid d-block mx-lg-auto" alt="Image of Mountain 2">
+							</div>
+							<div class="carousel-item">
+								<img src="images/home/mountain3.jpg" class="img-fluid d-block mx-lg-auto" alt="Image of Mountain 3">
+							</div>
+							<div class="carousel-item">
+								<img src="images/home/mountain4.jpg" class="img-fluid d-block mx-lg-auto" alt="Image of Mountain 4">
+							</div>
+						</div>
+					</div>	
+				</div> 
+				<div class="col-md-10 col-lg-6"> 
+					<h1 class="display-5 text-body-emphasis mb-3 lh-1 container-text"><strong>Gear up for your next adventure!</strong></h1> 
+					<p class="lead container-text"><strong>Adventure Gear is a brand that combines a passion for the outdoor life with fashion and confortable styles!<strong></p>
+					<p class="lead container-text"><strong>Let yourself be guided throughout our specialists' inovative designs, made with love and quality.</strong></p>
+				</div> 
+			</div> 
+		</div>
+		<!-- Who we are section -->
+		<div class="container px-4 py-5 modify-container">
+		  <div class="row align-items-center">
+			<!-- Image column -->
+			<div class="col-12 col-lg-6 text-center mb-4">				<!-- Image taken from https://freepik.com -->
+			  <img src="images/home/mountain5.jpg" alt="Image of Mountain 5" class="img-fluid rounded shadow-sm">
+			</div>
+			<!-- Text Column -->
+			<div class="col-12 col-lg-6 d-flex justify-content-center mt-3">
+			  <div class="container-text">
+				<h3 class="fw-bold text-body-emphasis mb-3 lh-1">Who we are and who's it for?</h3> 
+				<p class="lead">Adventure Gear Co. was born when two inovative irish friends - who dared to think that their passion about outdoor lifestyle could reach more people - created a brand that brings everything you need for your outdoor trips. It is 100% irish made and since 2015 it brings love and quality in every detail. Adventure Gear Co. was thought for those who want to deeply experience great outdoors and it invites you to gather with friends and family into the wild. Life is about those special moments when nature and great moments with your loved ones is all that matters!</p>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		<div class="container-fluid px-4 py-3 modify-container-head">
+		  <div class="row align-items-center">
+			<div class="col-lg-11"> 
+				<h4 class="fw-bold text-body-emphasis lh-1 mb-3">Shop by category:</h4> 
+			</div>
+		  </div>
+		</div>
+		<!-- Category Grids (Bootstrap classes)-->
+		<div class="container px-4 py-5 modify-container">
+		  <div class="row align-items-center">
+			<div class="col-12 col-sm-6 col-md-4 mb-3 text-center">				<!-- Images taken from https://freepik.com -->
+			  <a href="clothing.html">
+				<img src="images/clothing/clothing1.png" alt="Clothing 1" class="grid-img">
+			  </a>
+			</div>
+			<div class="col-12 col-sm-6 col-md-4 mb-3 text-center">
+			  <a href="footwear.html">
+				<img src="images/footwear/footwear1.png" alt="Footwear 1" class="grid-img">
+			  </a>
+			</div>
+			<div class="col-12 col-sm-6 col-md-4 mb-3 text-center">
+			  <a href="equipment.html">
+				<img src="images/equipment/equipment1.png" alt="Equipment 1" class="grid-img">
+			  </a>
+			</div>
+		  </div>
+		</div>		
+		</main>
+	  <!-- footer (Bootstrap classes)-->
+		<footer class="modify-footer">
+		  <div class="container-fluid">
+			<div class="row px-4 py-3 align-items-center justify-content-between">
+			  <!-- Text -->
+			   <div class="col-md-6 d-flex align-items-center">
+				<span class="footer-copyright">&copy 2026 Adventure Gear Co., Inc - All rights reserved</span>
+			  </div>
+			  <!-- Social Media Icons (Bootstrap icons) -->
+			  <div class="col-md-6 text-end">
+				<a href="" class="footer-icon"><i class="bi bi-instagram"></i></a>
+				<a href="" class="footer-icon"><i class="bi bi-facebook"></i></a>
+			  </div>
+			</div>
+		  </div>
+		</footer>
+		<!--Bootstrap JS and Icons-->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+	</body>
+</html>
+
+
+<!-- =============================== REFERENCES ===============================================
+
+1 - Content based in:				
+1.1 - CSS and Bootstrap Tutorials from https://www.w3schools.com/
+1.2 - Bootstrap Docs https://getbootstrap.com/docs
+1.3 - Web Development Course from https://www.udemy.com/course/web-completo/
+1.4 - Class notes
+
+2 - All the elements in this page use Bootstrap Classes in order to maintain responsiveness;
+													
+3 - Font-family being used 'Rubik' is from Google Fonts;
+
+4 - All images were taken from Freepik.com, a free image bank;
+
+5 - The brand logo was made using Canva.
+
+============================================================================================= -->

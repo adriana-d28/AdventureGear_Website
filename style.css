@@ -1,0 +1,340 @@
+/* style.css */
+
+* { 				/* reset patterns and define default font */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Rubik", sans-serif;
+}
+
+/*************************
+Main color pattern:	     *
+Brown: rgb(169, 96, 56)	 *
+Green: rgb(221, 234, 215)*
+*************************/
+
+body { 				
+  background-color: rgb(221, 234, 215);
+  display: grid;
+  min-height: 100vh;			/* it makes the rows fill the page vertically  */
+  grid-template-rows: auto 1fr auto;
+}
+
+/* HEADER - NAVBAR */
+
+.modify-navbar {
+  background-color: rgb(169, 96, 56);
+  border: 1px solid rgb(134, 76, 45);
+}
+
+/* Menu links and search-box */
+
+.modify-navbar .nav-link {
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+  margin: 0 5px;
+  transition: color 0.3s ease;
+}
+
+.modify-navbar .nav-link:hover,
+.modify-navbar .nav-link.active {
+  color: rgb(221, 234, 215);
+}
+
+.search-box {
+  margin-left: 20px;
+}
+
+.search-box .form-control {
+  background-color: rgb(221, 234, 215);
+  border: none;
+  border-radius: 20px;
+  padding-left: 15px;
+  font-size: 0.9rem;
+}
+
+.search-box .form-control:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(221, 234, 215, 0.8);
+  background-color: #fff;
+}
+
+/* search button - lupe */
+.search-btn {
+  background-color: rgb(221, 234, 215);
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(169, 96, 56);
+  transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+  background-color: rgb(200, 220, 190);
+}
+
+/* navbar toggler - hamburguer */
+.navbar-toggler {
+  border: 2px solid rgb(221, 234, 215);
+  border-radius: 6px;
+}
+
+.navbar-toggler-btn {
+  background-image: none;
+  position: relative;
+}
+
+.navbar-toggler-btn::before {
+  content: "\2630"; /* icon ☰ */
+  font-size: 1.4rem;
+  color: rgb(221, 234, 215);
+}
+
+/* MAIN - HOME */
+
+.modify-container {		
+background-color: rgb(221, 234, 215);
+border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+max-width: 100%;
+padding-left: 1.5rem;
+padding-right: 1.5rem;
+}
+
+.container-text {
+justify-content: center;
+display: flex;
+flex-direction: column;
+height: 100%;
+text-align: center;
+}
+
+.carousel-inner {
+border-radius: 8px;	
+}
+
+.carousel-item {
+ transition: transform 2s ease, opacity .5s ease-out; 		/* images slide automatically */
+}
+
+.grid-img {
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 467 / 700;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.grid-img:hover {
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+
+.modify-footer {
+  width: 100%;
+  background-color: rgb(221, 234, 215);   
+  color: rgb(169, 96, 56);                 
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+/* Footer - text */
+.modify-footer .footer-copyright {
+  font-weight: 500;
+  font-size: 15px;
+  color: rgb(138, 138, 92);
+}
+
+/* Footer - icons */
+.footer-icon {
+  color: rgb(169, 96, 56);
+  font-size: 24px;
+  margin-left: 15px;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.footer-icon:hover {
+  color: rgb(140, 75, 40);      
+  transform: scale(1.1);
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .modify-footer .row {
+    text-align: center;
+  }
+  .footer-icon {
+    margin: 10px;
+  }
+}
+
+/******** PRODUCTS PAGE *********/
+
+.modify-container-head{
+width: 100%;
+background-color: rgb(221, 234, 215);
+padding-top: 2px;
+padding-bottom: 2px;
+text-align: center;
+}
+
+.custom-container-clothing {
+width: 100%;
+background-color: rgb(221, 234, 215);
+border-bottom: 1px solid #ccc;
+box-shadow: inset 0 1px 0 rgba(0, 0, 0, 0.05);
+padding-top: 3px;
+padding-bottom: 3px;	
+}
+
+/* Product CARDS */
+
+.product-card {
+  background: #fff;
+  height: 460px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Product images */
+.product-image {
+  overflow: hidden;
+  width: 100%;
+  height: 60%;
+}
+.product-image img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-card:hover img {
+  transform: scale(1.06);
+}
+
+.product-info {
+  padding: 10px;
+  text-align: center;
+}
+.product-title {
+  color: rgb(169, 96, 56);
+  font-weight: bold;
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+.product-desc {
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 8px;
+}
+.product-price {
+  font-weight: bold;
+  color: rgb(169, 96, 56);
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.btn-buy {
+  background-color: rgb(169, 96, 56);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  display: inline-block;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.btn-buy:hover {
+  background-color: rgb(140, 75, 40);
+  transform: scale(1.05);
+}
+
+/* Category Filter bar */
+
+.modify-filter-bar {
+  background-color: rgb(221, 234, 215); 
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.filter-btns {
+  font-size: 0.9rem;
+  padding: 5px 10px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.filter-btns.active,
+.filter-btns:hover {
+  background-color: rgb(169, 96, 56);
+  color: #fff;
+  border-color: rgb(169, 96, 56);
+}
+/* Filter text */
+.modify-filter-bar h6 {
+  font-weight: 600;
+  color: rgb(169, 96, 56);
+}
+/* Responsiveness */
+@media (max-width: 768px) {
+  .custom-filter-bar {
+    text-align: center;
+  }
+  .btn-group {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/******* CONTACT US PAGE ********/
+
+/* Form - center aligned and width */
+.form-wrapping {
+  background-color: rgb(221, 234, 200); 
+  max-width: 100%; 
+  color: #333; 
+}
+
+/* Labels text */
+.form-label {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Bootstrap error message */
+.invalid-feedback {
+  color: #d9534f;
+  font-size: 0.9em;
+}
+
+/* Responsiveness */
+@media (max-width: 576px) {
+  .form-wrapping {
+    margin: 0 15px;
+  }
+}
+
+/*************************** References **************************************
+																			 *
+Content based in:															 *					
+1 - CSS and Bootstrap Tutorials from https://www.w3schools.com/ 			 *
+2 - Bootstrap Docs https://getbootstrap.com/docs							 *
+3 - Web Development Course from https://www.udemy.com/course/web-completo/	 *
+4 - Class notes								 					 *
+																			 *
+******************************************************************************/

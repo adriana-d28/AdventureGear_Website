@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Adventure Gear Co - Contact Us</title>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> 			<!-- Bootstrap -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">												<!-- Google Fonts -->
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+		<!--[if lt IE 9]><script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->	 <!-- Script for I.E. earlier versions -->
+	</head>
+	<body>
+		<header>
+		<!-- Navbar (Bootstrap class)-->
+		<nav class="navbar navbar-expand-md navbar-dark modify-navbar">
+			<div class="container-fluid">
+			<a class="navbar-brand" href="index.html">
+				<img src="images/logo/AdventureGearLogo.jpg" alt="Adventure Gear Co. Logo" style="max-width:160px;">  <!-- Logo made in https://canva.com -->
+			</a>
+			<!--Menu button (Bootstrap class)-->
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" 
+					aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-btn"></span>
+			</button>
+			<!-- Menu itens (Bootstrap class)-->
+			<div class="collapse navbar-collapse" id="navbarMain">
+				<ul class="navbar-nav ms-auto mb-2 mb-md-0">
+					<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+					<li class="nav-item"><a class="nav-link" href="shop.html">Shop all</a></li>
+					<li class="nav-item"><a class="nav-link" href="clothing.html">Clothing</a></li>
+					<li class="nav-item"><a class="nav-link" href="footwear.html">Footwear</a></li>
+					<li class="nav-item"><a class="nav-link" href="equipment.html">Equipment</a></li>
+					<li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+				</ul>
+				<!-- Search box menu (Bootstrap class)-->
+				<form class="d-flex search-box" role="search">
+				<input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+				<!-- Lupe icon (Bootstrap class)-->
+				<button class="btn search-btn" type="submit">
+				<i class="bi bi-search"></i>
+				</button>
+				</form>
+			</div>
+			</div>
+		</nav>
+		</header>
+		<!--Main page-->
+		<main>
+		<div class="container-fluid px-4 py-3 modify-container-head">		<!-- Bootstrap classes for Banner and Contact Form (and all its elements) -->
+		  <div class="row align-items-center">
+			<div class="col-lg-11"> 
+				<h3 class="fw-bold text-body-emphasis mb-3 lh-1">Contact Us</h3> 
+				<p class="lead">Do you have any questions? We are here to answer them! Please enter your details and requirement in the form below:</p>
+			</div>
+		  </div>
+		</div>
+		<!-- Contact Form -->
+		
+		<!-- The Ids 'contactForm', 'textArea' and 'textCounter' are being used to connect elements to JavaScript functions in validation.js file -->
+		
+		<div class="container-fluid py-5 modify-container"> 	<!-- same class as the main containers in index.html page -->
+		  <div class="row justify-content-center">
+			<div class="col-11 col-md-6 col-lg-5 form-wrapping p-4 rounded shadow">
+			  <form id="contactForm" novalidate> 	<!-- Bootstrap attribute 'novalidate' to add validation -->
+				<div class="mb-3">
+				  <label for="firstName" class="form-label">First Name:</label>
+				  <input type="text" class="form-control" id="firstName" placeholder="e.g. John" required>
+				  <div class="invalid-feedback">Please enter your first name.</div>
+				</div>
+				<div class="mb-3">
+				  <label for="lastName" class="form-label">Last Name:</label>
+				  <input type="text" class="form-control" id="lastName" placeholder="e.g. Donelly" required>
+				  <div class="invalid-feedback">Please enter your last name.</div>
+				</div>
+				<div class="mb-3">
+				  <label for="phoneNumber" class="form-label">Phone Number:</label>
+				  <input type="tel" class="form-control" id="phoneNumber" placeholder="e.g. 089 625 9090" pattern="[0-9 ]+" required>
+				  <div class="invalid-feedback">Please enter a valid phone number.</div>
+				</div>
+				<div class="mb-3">
+				  <label for="emailAddress" class="form-label">Email address:</label>
+				  <input type="email" class="form-control" id="emailAddress" placeholder="e.g. name@email.com" required>
+				  <div class="invalid-feedback">Please enter a valid email address.</div>
+				</div>
+				<div class="mb-3">
+				  <select class="form-select" id="subjectSelect" required>
+					<option value="">Please select the main subject:</option>
+					<option value="Payment">Payment</option>
+					<option value="Products">Products</option>
+					<option value="Order">Order</option>
+					<option value="Complaint">Complaint</option>
+					<option value="Compliment">Compliment</option>
+				  </select>
+				  <div class="invalid-feedback">Please select a subject.</div>
+				</div>
+				<div class="mb-3">
+				  <label for="textArea" class="form-label">Describe your requirement:</label>
+				  <textarea class="form-control" id="textArea" rows="4" minlength="20" maxlength="500" required></textarea>
+				  <div class="invalid-feedback">Please provide a brief description between 20-500 characters.</div>
+				  <small id="textCounter" class="form-text text-muted">0 / 500 characters</small>
+				</div>
+				<div class="text-center">
+				  <button type="submit" class="btn btn-buy px-4 py-2">Submit</button>
+				</div>
+			  </form>
+			</div>
+		  </div>
+		</div>	
+		</main>
+		<!-- Footer (Bootstrap classes) -->
+		<footer class="modify-footer">
+		  <div class="container-fluid">
+			<div class="row justify-content-between align-items-center py-3 px-4">
+			  <div class="col-md-6 d-flex align-items-center">
+				<span class="footer-copyright">&copy 2026 Adventure Gear Co., Inc - All rights reserved</span>
+			  </div>
+			  <div class="col-md-6 text-end">
+				<a href="" class="footer-icon"><i class="bi bi-instagram"></i></a>
+				<a href="" class="footer-icon"><i class="bi bi-facebook"></i></a>
+			  </div>
+			</div>
+		  </div>
+		</footer>		
+		<!--Bootstrap JS and Icons-->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+		<script src="js/validation.js"></script>
+	</body>
+</html>
+
+
+<!-- =============================== REFERENCES ===============================================
+
+1 - Content based in:				
+1.1 - CSS and Bootstrap Tutorials from https://www.w3schools.com/
+1.2 - Bootstrap Docs https://getbootstrap.com/docs
+1.3 - Web Development Course from https://www.udemy.com/course/web-completo/
+1.4 - Class notes
+
+2 - All the elements in this page use Bootstrap Classes in order to maintain responsiveness;
+													
+3 - Font-family being used 'Rubik' is from Google Fonts;
+
+4 - All images were taken from Freepik.com, a free image bank;
+
+5 - The brand logo was made using Canva.
+
+============================================================================================= -->

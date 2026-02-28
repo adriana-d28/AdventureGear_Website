@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Adventure Gear Co - Shop</title>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> 				<!-- Bootstrap -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>											<!--Google Fonts -->
+		<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+		<!--[if lt IE 9]><script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->	  <!-- Script for I.E. earlier versions -->
+	</head>
+	<body>
+		<header>
+		<!--Navbar (Bootstrap class) -->
+		<nav class="navbar navbar-expand-md navbar-dark modify-navbar">
+			<div class="container-fluid">
+			<a class="navbar-brand" href="index.html">
+				<img src="images/logo/AdventureGearLogo.jpg" alt="Adventure Gear Co. Logo" style="max-width:160px;">  <!-- Logo made in https://canva.com -->
+			</a>
+			<!--Menu button (Bootstrap class) -->
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" 
+					aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-btn"></span>
+			</button>
+			<!--Menu itens (Bootstrap class) -->
+			<div class="collapse navbar-collapse" id="navbarMain">
+				<ul class="navbar-nav ms-auto mb-2 mb-md-0">
+					<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+					<li class="nav-item"><a class="nav-link" href="shop.html">Shop all</a></li>
+					<li class="nav-item"><a class="nav-link" href="clothing.html">Clothing</a></li>
+					<li class="nav-item"><a class="nav-link" href="footwear.html">Footwear</a></li>
+					<li class="nav-item"><a class="nav-link active" href="equipment.html">Equipment</a></li>
+					<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+				</ul>
+				<!--Search box menu (Bootstrap class)-->
+				<form class="d-flex search-box" role="search">
+				<input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+				<!--Lupe icon (Bootstrap class)-->
+				<button class="btn search-btn" type="submit">
+				<i class="bi bi-search"></i>
+				</button>
+				</form>
+			</div>
+			</div>
+		</nav>
+		</header>
+		<!--Main page-->
+		<main>
+		<div class="container-fluid px-4 py-3 modify-container-head">
+		  <div class="row align-items-center">
+			<div class="col-lg-11"> 
+				<h3 class="fw-bold text-body-emphasis mb-3 lh-1">Equipment section:</h3> 
+				<p class="lead">Need some outdoors equipment? Check out our collection of backpacks, tents and much more!</p>
+			</div>
+		  </div>
+		</div>
+			<!-- Grids for products (Bootstrap class) -->
+		<div class="container-fluid px-4 py-5 modify-container-clothing">
+		  <div class="row g-4 align-items-center">
+			<!-- Product 7 -->
+			<div class="col-11 col-sm-6 col-md-4">
+			  <div class="product-card" data-category="equipment">
+				<div class="product-image">
+				  <img src="images/equipment/equipment2.jpg" alt="Backpack 1" class="img-fluid">		<!-- Images taken from https://freepik.com -->
+				</div>
+				<div class="product-info text-center">
+				  <h5 class="product-title">20L Backpack</h5>
+				  <p class="product-desc">Stylish red and brown backpack. Unisex.</p>
+				  <p class="product-price">€29.90</p>
+				  <button class="btn btn-buy">Buy Now</button>				<!--Bootstrap buttons-->
+				  <button class="btn btn-buy">Add to cart</button>
+				</div>
+			  </div>
+			</div>
+			<!-- Product 8 -->
+			<div class="col-11 col-sm-6 col-md-4">
+			  <div class="product-card" data-category="equipment">
+				<div class="product-image">
+				  <img src="images/equipment/equipment3.jpg" alt="Backpack 2" class="img-fluid img-left">
+				</div>
+				<div class="product-info text-center">
+				  <h5 class="product-title">35L Backpack</h5>
+				  <p class="product-desc">Blue and grey backpack. Waterproof. Resistant and durable.</p>
+				  <p class="product-price">€39.90</p>
+				  <button class="btn btn-buy">Buy Now</button>
+				  <button class="btn btn-buy">Add to cart</button>
+				</div>
+			  </div>
+			</div>
+			<!--Product 9-->
+			<div class="col-11 col-sm-6 col-md-4">
+			  <div class="product-card" data-category="equipment">
+				<div class="product-image">
+				  <img src="images/equipment/equipment4.jpg" alt="Backpack 3" class="img-fluid">
+				</div>
+				<div class="product-info text-center">
+				  <h5 class="product-title">40L Backpack</h5>
+				  <p class="product-desc">Blue backpack with orange details. Waterproof.</p>
+				  <p class="product-price">€39.90</p>
+				  <button class="btn btn-buy">Buy Now</button>
+				  <button class="btn btn-buy">Add to cart</button>
+				</div>
+			  </div>
+			</div>
+			<!--Product 10-->
+			<div class="col-11 col-sm-6 col-md-4">
+			  <div class="product-card" data-category="equipment">
+				<div class="product-image">
+				  <img src="images/equipment/equipment5.jpg" alt="Tent 1" class="img-fluid">
+				</div>
+				<div class="product-info text-center">
+				  <h5 class="product-title">Tent 2-3 people</h5>
+				  <p class="product-desc">Suits from 2 to 3 people comfortably. It has ultra-resistant plastic rods in its structure.</p>
+				  <p class="product-price">€129.90</p>
+				  <button class="btn btn-buy">Buy Now</button>
+				  <button class="btn btn-buy">Add to cart</button>
+				</div>
+			  </div>
+			</div>
+			<!--Product 11-->
+			<div class="col-11 col-sm-6 col-md-4">
+			  <div class="product-card" data-category="equipment">
+				<div class="product-image">
+				  <img src="images/equipment/equipment6.jpg" alt="Tent 2" class="img-fluid">
+				</div>
+				<div class="product-info text-center">
+				  <h5 class="product-title">Tent 2 people</h5>
+				  <p class="product-desc">Windproof and waterproof blue tent. It suits perfectly 2 people.</p>
+				  <p class="product-price">€99.90</p>
+				  <button class="btn btn-buy">Buy Now</button>
+				  <button class="btn btn-buy">Add to cart</button>
+				</div>
+			  </div>
+			</div>
+			<!--Product 12-->
+			<div class="col-11 col-sm-6 col-md-4">
+			  <div class="product-card" data-category="equipment">
+				<div class="product-image">
+				  <img src="images/equipment/equipment7.jpg" alt="Hiking Poles" class="img-fluid">
+				</div>
+				<div class="product-info text-center">
+				  <h5 class="product-title">Hiking Poles</h5>
+				  <p class="product-desc">Resistant and durable hiking poles. Made in plastic and aluminum.</p>
+				  <p class="product-price">€29.90</p>
+				  <button class="btn btn-buy">Buy Now</button>
+				  <button class="btn btn-buy">Add to cart</button>
+				</div>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		</main>
+			<!--Footer (Bootstrap class and icons)-->
+		<footer class="modify-footer">
+		  <div class="container-fluid">
+			<div class="row justify-content-between align-items-center py-3 px-4">
+			   <div class="col-md-6 d-flex align-items-center">
+				<span class="footer-copyright">&copy 2026 Adventure Gear Co., Inc - All rights reserved</span>
+			  </div>
+			  <div class="col-md-6 text-end">
+				<a href="" class="footer-icon"><i class="bi bi-instagram"></i></a>
+				<a href="" class="footer-icon"><i class="bi bi-facebook"></i></a>
+			  </div>
+			</div>
+		  </div>
+		</footer>
+		<!--Bootstrap JS and Icons-->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+	</body>
+</html>	
+
+
+<!-- =============================== REFERENCES ===============================================
+
+1 - Content based in:				
+1.1 - CSS and Bootstrap Tutorials from https://www.w3schools.com/
+1.2 - Bootstrap Docs https://getbootstrap.com/docs
+1.3 - Web Development Course from https://www.udemy.com/course/web-completo/
+1.4 - Class notes
+
+2 - All the elements in this page use Bootstrap Classes in order to maintain responsiveness;
+													
+3 - Font-family being used 'Rubik' is from Google Fonts;
+
+4 - All images were taken from Freepik.com, a free image bank;
+
+5 - The brand logo was made using Canva.
+
+============================================================================================= -->
